@@ -2,7 +2,7 @@ meta:
   title: Awesome Egocentric Atlas
   description: "Awesome Egocentric Atlas is a catalog of egocentric AI resources for egocentric vision, embodied AI, robotics, VLA, world models, WMA, memory, AR/VR, and hand-object interaction."
   last_major_audit: "2026-08-23"
-  last_updated: "2026-10-29"
+  last_updated: "2026-12-01"
   scope: Egocentric, first-person, wearable-camera, AR/VR headset, body/wrist camera, and ego-exo datasets, benchmarks, models, and tools.
   status_legend:
     open: Public data, annotations, or code were available at the last check; see asset-specific notes and licenses.
@@ -5367,6 +5367,111 @@ resources:
     verified_at: "2026-07-08"
     release_note: "arXiv scan 2026-07-08; verify data release, privacy terms, annotation license, and evaluation server/code before marking open."
     citation_key: s_ember_2026
+
+  - name: Humyn Labs APAC Egocentric Stereo (Labeled)
+    kind: dataset
+    released: "2026-08"
+    venue: "Hugging Face"
+    year: 2026
+    status: open
+    url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled
+    data: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled
+    project: https://humynlabs.ai/curated-ego
+    scale: "12 one-minute head-mounted work clips (about 12 minutes) across industrial, hospitality, logistics, and retail scenes; rectified side-by-side stereo RGB at 1920x1080 per eye and 30 fps, depth-map videos, hand/head tracking renders, and 248 three-second action segments with verb, object, attribute, and caption labels (78 verbs)"
+    modalities: [egocentric-video, stereo-video, depth, action-labels, captions]
+    tasks: [hand-object-interaction, action-recognition, captioning, robot-learning]
+    modality_notes: "Hand and head tracking are distributed as rendered videos rather than keypoint arrays; camera intrinsics, baseline, and extrinsics are not shipped, so metric reconstruction is not possible from this release alone."
+    created_by: Humyn Labs
+    released_by: humyn-labs on Hugging Face
+    publisher: Hugging Face
+    license: "cc-by-4.0"
+    license_url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled
+    verified_at: "2026-12-01"
+    citation_key: humynlabs_apac_egocentric_stereo_labeled_2026
+
+  - name: Humyn Labs Egocentric 3-Camera Array
+    kind: dataset
+    released: "2026-08"
+    venue: "Hugging Face"
+    year: 2026
+    status: open
+    url: https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array
+    data: https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array
+    project: https://humynlabs.ai/curated-ego
+    scale: "Three ~20-minute tasks (sort and repack, cooking, packing T-shirts) recorded simultaneously from head, left-wrist, and right-wrist cameras at 1440x1080 and 29.97 fps: 60.9 minutes of activity, 182.6 minutes of video, 328,129 timestamped frames, about 17.5M gyroscope samples (~1.6 kHz) and 2.2M accelerometer samples (~200 Hz)"
+    modalities: [egocentric-video, wrist-camera-video, imu]
+    tasks: [bimanual-manipulation, sensor-fusion, imitation-learning, action-recognition]
+    modality_notes: "Raw sensor release with no action labels, captions, magnetometer, or camera calibration; cross-camera sync is implicit and drifts about one frame over 20 minutes. Wrist cameras frequently capture the wearer's face."
+    created_by: Humyn Labs
+    released_by: humyn-labs on Hugging Face
+    publisher: Hugging Face
+    license: "cc-by-4.0"
+    license_url: https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array
+    verified_at: "2026-12-01"
+    citation_key: humynlabs_egocentric_3_camera_array_2026
+
+  - name: Humyn Labs APAC Egocentric Monocular (Labeled)
+    kind: dataset
+    released: "2026-08"
+    venue: "Hugging Face"
+    year: 2026
+    status: open
+    url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled
+    data: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled
+    project: https://humynlabs.ai/curated-ego
+    scale: "12 one-minute work clips (about 12 minutes) across industrial, hospitality, logistics, and retail scenes, released as 1920x1080 hand- and head-tracking renders, with 252 three-second segments labeled with verb, object, attributes, and a two-sentence caption (87 verbs)"
+    modalities: [egocentric-video, action-labels, captions]
+    tasks: [action-recognition, captioning, hand-object-interaction]
+    modality_notes: "Video is released as hand- and head-tracking renders rather than the raw camera feed; fixed 3-second segments may not align with action boundaries; no train/test split, depth, or camera pose."
+    created_by: Humyn Labs
+    released_by: humyn-labs on Hugging Face
+    publisher: Hugging Face
+    license: "cc-by-4.0"
+    license_url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled
+    verified_at: "2026-12-01"
+    citation_key: humynlabs_apac_egocentric_monocular_labeled_2026
+
+  - name: Humyn Labs LATAM Egocentric Residential (IMU)
+    kind: dataset
+    released: "2026-08"
+    venue: "Hugging Face"
+    year: 2026
+    status: open
+    url: https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU
+    data: https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU
+    project: https://humynlabs.ai/curated-ego
+    scale: "20 head-mounted household-chore clips (39 minutes) from Brazil, Argentina, Venezuela, and Peru with about 397K accelerometer and gyroscope samples at roughly 100 Hz and clip-level task, setting, and time-of-day metadata"
+    modalities: [egocentric-video, imu, metadata]
+    tasks: [activity-recognition, sensor-fusion, wearable-sensing]
+    modality_notes: "No action-boundary, hand-pose, or depth annotations; IMU sync is clip-accurate for 13 of 20 samples and the accelerometer is reported in g."
+    created_by: Humyn Labs
+    released_by: humyn-labs on Hugging Face
+    publisher: Hugging Face
+    license: "cc-by-4.0"
+    license_url: https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU
+    verified_at: "2026-12-01"
+    citation_key: humynlabs_latam_egocentric_residential_imu_2026
+
+  - name: Humyn Labs APAC Egocentric Residential Voiceover
+    kind: dataset
+    released: "2026-08"
+    venue: "Hugging Face"
+    year: 2026
+    status: open
+    url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover
+    data: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover
+    project: https://humynlabs.ai/curated-ego
+    scale: "10 first-person household and retail task recordings (38 minutes 39 seconds, up to 4K) with spoken narration and 430 timed WebVTT/ASS caption cues (308 narration and 122 sound-event cues)"
+    modalities: [egocentric-video, audio, speech, captions]
+    tasks: [audio-visual, captioning, procedure-understanding, activity-recognition]
+    modality_notes: "No speaker labels, word-level timings, or action-segment labels."
+    created_by: Humyn Labs
+    released_by: humyn-labs on Hugging Face
+    publisher: Hugging Face
+    license: "cc-by-4.0"
+    license_url: https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover
+    verified_at: "2026-12-01"
+    citation_key: humynlabs_apac_egocentric_residential_voiceover_2026
 
   - name: Humanola Egocentric Hand-Pose Sample
     kind: dataset

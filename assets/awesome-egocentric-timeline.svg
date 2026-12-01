@@ -20,7 +20,7 @@
     <clipPath id="c2"><rect x="382" y="455.3" width="96" height="24.7" rx="8"/></clipPath>
     <clipPath id="c3"><rect x="622" y="431" width="96" height="49" rx="8"/></clipPath>
     <clipPath id="c4"><rect x="862" y="385.7" width="96" height="94.3" rx="8"/></clipPath>
-    <clipPath id="c5"><rect x="1102" y="242" width="96" height="238" rx="8"/></clipPath>
+    <clipPath id="c5"><rect x="1102" y="239.7" width="96" height="240.3" rx="8"/></clipPath>
     <style>
       .ink { fill: #14212b; }
       .kicker { font: 700 14px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #0b8f98; letter-spacing: .16em; }
@@ -55,7 +55,7 @@
     <rect x="502" y="145" width="14" height="14" rx="3" fill="#b8c2c9"/><text class="lg" x="523" y="157">collection</text>
   </g>
 
-  <!-- gridlines generated from live catalog max=510, axis_max=600, tick_step=100 -->
+  <!-- gridlines generated from live catalog max=515, axis_max=600, tick_step=100 -->
   <line class="grid" x1="110" y1="433.3" x2="1210" y2="433.3"/>
   <text class="gridlabel" x="100" y="437.3" text-anchor="end">100</text>
   <line class="grid" x1="110" y1="386.7" x2="1210" y2="386.7"/>
@@ -97,29 +97,29 @@
     <rect class="seg" x="862" y="385.7" width="96" height="4.2" fill="#7a6ff0"/>
   </g>
   <g clip-path="url(#c5)" filter="url(#shadow)">
-    <rect class="seg" x="1102" y="420.3" width="96" height="59.7" fill="#0b8f98"/>
-    <rect class="seg" x="1102" y="371.3" width="96" height="49" fill="#5b6b73"/>
-    <rect class="seg" x="1102" y="258.8" width="96" height="112.5" fill="#ef9f24"/>
-    <rect class="seg" x="1102" y="246.2" width="96" height="12.6" fill="#7a6ff0"/>
-    <rect class="seg" x="1102" y="244.8" width="96" height="1.4" fill="#b8c2c9"/>
+    <rect class="seg" x="1102" y="417.9" width="96" height="62.1" fill="#0b8f98"/>
+    <rect class="seg" x="1102" y="368.9" width="96" height="49" fill="#5b6b73"/>
+    <rect class="seg" x="1102" y="256.5" width="96" height="112.5" fill="#ef9f24"/>
+    <rect class="seg" x="1102" y="243.9" width="96" height="12.6" fill="#7a6ff0"/>
+    <rect class="seg" x="1102" y="242.5" width="96" height="1.4" fill="#b8c2c9"/>
   </g>
 
-  <polyline class="trend" points="190,464.6 430,455.3 670,431 910,385.7 1150,242"/>
-  <path class="proj" d="M1150 242 L1230 225" marker-end="url(#up)"/>
-  <text class="note" x="1210" y="204" text-anchor="middle">YTD</text>
+  <polyline class="trend" points="190,464.6 430,455.3 670,431 910,385.7 1150,239.7"/>
+  <path class="proj" d="M1150 239.7 L1230 222.7" marker-end="url(#up)"/>
+  <text class="note" x="1210" y="201.7" text-anchor="middle">YTD</text>
   <g>
     <circle cx="190" cy="464.6" r="5.5" fill="#ffffff" stroke="#0f3b45" stroke-width="2.4"/>
     <circle cx="430" cy="455.3" r="5.5" fill="#ffffff" stroke="#0f3b45" stroke-width="2.4"/>
     <circle cx="670" cy="431" r="5.5" fill="#ffffff" stroke="#0f3b45" stroke-width="2.4"/>
     <circle cx="910" cy="385.7" r="5.5" fill="#ffffff" stroke="#0f3b45" stroke-width="2.4"/>
-    <circle cx="1150" cy="242" r="6" fill="#ef9f24" stroke="#ffffff" stroke-width="2.4"/>
+    <circle cx="1150" cy="239.7" r="6" fill="#ef9f24" stroke="#ffffff" stroke-width="2.4"/>
   </g>
 
   <text class="count" x="190" y="452.6" text-anchor="middle">33</text>
   <text class="count" x="430" y="443.3" text-anchor="middle">53</text>
   <text class="count" x="670" y="419" text-anchor="middle">105</text>
   <text class="count" x="910" y="373.7" text-anchor="middle">202</text>
-  <text class="count" x="1150" y="230" text-anchor="middle">510</text>
+  <text class="count" x="1150" y="227.7" text-anchor="middle">515</text>
 
   <text class="era" x="190" y="510" text-anchor="middle">&#8804; 2018</text>
   <text class="anchor" x="190" y="531" text-anchor="middle">CMU-MMAC, GTEA</text>
