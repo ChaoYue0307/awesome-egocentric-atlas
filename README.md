@@ -33,7 +33,7 @@
   <a href="https://github.com/ChaoYue0307/awesome-egocentric-atlas/actions/workflows/validate.yml"><img alt="validate" src="https://github.com/ChaoYue0307/awesome-egocentric-atlas/actions/workflows/validate.yml/badge.svg"></a>
   <a href="https://chaoyue0307.github.io/awesome-egocentric-atlas/"><img alt="project site" src="https://img.shields.io/badge/site-GitHub%20Pages-067882"></a>
   <a href="https://huggingface.co/datasets/cy0307/awesome-egocentric-atlas"><img alt="Hugging Face mirror" src="https://img.shields.io/badge/Hugging%20Face-mirror-ffcc4d"></a>
-  <a href="data/resources.yml"><img alt="resources" src="https://img.shields.io/badge/resources-903-0097A7"></a>
+  <a href="data/resources.yml"><img alt="resources" src="https://img.shields.io/badge/resources-908-0097A7"></a>
   <a href="README.md#dataset-atlas"><img alt="datasets" src="https://img.shields.io/badge/datasets-vision%20%7C%20robotics%20%7C%20memory-344054"></a>
   <a href="README.md#models-tools-and-baselines"><img alt="models and tools" src="https://img.shields.io/badge/models-and%20tools-F5A623"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-667085"></a>
@@ -42,7 +42,7 @@
 
 **Awesome Egocentric Atlas** is a practical catalog of egocentric (first-person) datasets, benchmarks, models, and tools for egocentric vision, embodied AI and robotics, vision-language-action, world models, long-context memory, AR/VR, and hand-object interaction. Each entry summarizes its last-checked public-access status; consult the linked source for current access and licensing.
 
-**Updated:** 2026-10-29.
+**Updated:** 2026-12-01.
 **Last broad catalog audit:** 2026-08-23. Selected entries were checked on 2026-10-29; each resource's `verified_at` records its own check date, not a reproduction of its experiments.
 **Scope:** the main atlas centers on **human or animal first-person capture** from head, glasses, headset, body, wrist, handheld, or synchronized ego-exo rigs (where the ego view is central), alongside explicitly identified synthetic first-person resources. Related but non-egocentric resources, including robot-only datasets, multi-view robotic benchmarks, autonomous-driving 4D data, and general long-video reasoning, are listed separately under [Adjacent and Related Resources](#adjacent-and-related-resources).
 
@@ -101,7 +101,7 @@ For experimental planning, start with the [capture and annotation guide](docs/co
 
 | Signal | What it means for readers |
 | :--- | :--- |
-| 903 egocentric resources | 242 datasets, 155 benchmarks, 450 models, and 45 toolkits, plus 4 collection hubs — across vision, robotics, memory, and AR. 179 related non-egocentric resources are listed separately. |
+| 908 egocentric resources | 247 datasets, 155 benchmarks, 450 models, and 45 toolkits, plus 4 collection hubs — across vision, robotics, memory, and AR. 179 related non-egocentric resources are listed separately. |
 | 6 research areas | Foundation video, procedure/action, hands and 3D, memory/reasoning, robotics/VLA, and AR/wearable sensing. |
 | 5 access states | `open`, `request`, `benchmark`, `partial`, and `watch` keep availability visible before you plan experiments. |
 | Machine-checked catalog | [`data/resources.yml`](data/resources.yml) is the source for type, year, status, URL, tasks, and provenance — and CI keeps the public artifacts in sync. |
@@ -269,6 +269,7 @@ Egocentric human-manipulation and wrist-camera data aimed at vision-language-act
 | [HumanVerse-500 / lambda_0](https://arxiv.org/abs/2610.00438) | 2026-09 | arXiv | Reported 500-hour wearable corpus synchronizing egocentric video with body and hand motion, used by the lambda_0 humanoid loco-manipulation policy | human demonstrations, full body motion, loco manipulation | watch |
 | [EgoWild / EgoWild2Dex](https://arxiv.org/abs/2609.23755) | 2026-09 | arXiv | Reported 538.9 hours, 179,049 episodes, 125,961 task descriptions, and 1,282 object categories from in-the-wild head-camera manipulation | human demonstrations, dexterous manipulation, cross embodiment transfer | watch |
 | [HuRo](https://3587jjh.github.io/HuRo/) | 2026-09 | CoRL 2026 | Reported 630K robotized episodes and 142M frames from five human egocentric sources; aligns rendered robot observations with retargeted actions | human to robot transfer, vla, data annotation | partial |
+| [Humyn Labs Egocentric 3-Camera Array](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array) | 2026-08 | Hugging Face | Three ~20-minute tasks from synchronized head and both-wrist cameras with per-frame timestamps and per-camera ~1.6 kHz gyroscope and ~200 Hz accelerometer; raw sensor data, no labels | Bimanual wrist-camera manipulation and video-IMU fusion | open |
 | [EgoViz-120](https://huggingface.co/datasets/humaidtech/EgoViz-120) | 2026-08 | Hugging Face | 120.4 hours, 5,392 clips, and 12 workplace categories; stereo RGB-D, wrist cameras, three IMUs, hand pose, and action labels in MCAP | human demonstrations, hand object interaction, sensor fusion | open |
 | [Egocentric Manufacturing](https://huggingface.co/datasets/Worlddatalabs/egocentric-manufacturing) | 2026-08 | Hugging Face | 259 gated clips, about 100 hours, 14 live-factory process domains, 256 workers, 3,911 scenes, and 2,081 entities | Industrial procedures, VLA pretraining, and authentic plant-floor HOI | request |
 | [Axis Ego Samples](https://huggingface.co/datasets/axisrobotics/axis-ego-samples) | 2026-08 | Hugging Face | Public 100-hour LeRobot egocentric sample across nine-plus work domains, plus ten episodes from a separate 150-hour delivery corpus; reuse terms are unstated | Broad workplace human-demonstration and loader experiments | open |
@@ -432,6 +433,7 @@ Fine-grained hand, object, contact, and 3D-pose datasets, including emerging eve
 | Resource | Released | Venue | Scale / signal | Best for | Status |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | [EEH-R / EventEgoHands++](https://ryhara.github.io/EventEgoHandsV2/) | 2026-09 | IEEE Access 2026 | Real event-camera hand dataset with about 1M annotated frames, 85 sequences, eight participants, and 2.36 hours; accompanies an expanded synthetic N-HOT3D | 3d hand reconstruction, hand pose estimation, event based vision | request |
+| [Humyn Labs APAC Egocentric Stereo (Labeled)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled) | 2026-08 | Hugging Face | 12 one-minute work clips with side-by-side stereo RGB, depth-map videos, hand/head tracking renders, and 248 three-second verb/object/caption segments; no audio, IMU, or calibration | Stereo-depth hand-object interaction and fine-grained action labels in real workplaces | open |
 | [HOPE](https://subin6.github.io/page-hope) | 2026-08 | arXiv | Predicts temporally evolving per-vertex hand pressure and contact from monocular hand-centric video by unifying tactile-glove, planar-pressure, and contact labels | Dynamic hand-object pressure and contact estimation | watch |
 | [EgoBrain-Mini](https://huggingface.co/datasets/ut-vision/EgoBrain-Mini) | 2026-08 | Hugging Face | 40 participants and 1,562 segments with synchronized video, EEG, IMU, and audio; processed action subset, with variable IMU rates | Multimodal action understanding and sensor fusion | request |
 | [EgoGVAE](https://arxiv.org/abs/2607.27755) | 2026-07 | ECCV 2026 | Guided variational autoencoder reconstructing full-body meshes from head pose with one-step sampling and reported 50x+ faster inference than diffusion alternatives | Fast head-conditioned ego-body mesh recovery | watch |
@@ -535,6 +537,8 @@ Long-horizon daily-life capture and the question-answering benchmarks that probe
 | Resource | Released | Venue | Scale / signal | Best for | Status |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | [NextMe-800 / NextAct](https://kkkkawayi.github.io/nextme-800/) | 2026-10 | arXiv | 795 hours from one Aria wearer across a 126-day span, with 527 recordings on 114 recording days; gaze, audio, five-level captions, and a 1,500-point NextAct benchmark | lifelogging, personalized assistance, action anticipation | request |
+| [Humyn Labs APAC Egocentric Residential Voiceover](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover) | 2026-08 | Hugging Face | 10 narrated first-person household and retail recordings (about 39 minutes, up to 4K) with 430 timed narration and sound-event caption cues | Narrated activity understanding and audio-visual captioning | open |
+| [Humyn Labs LATAM Egocentric Residential (IMU)](https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU) | 2026-08 | Hugging Face | 20 head-mounted household-chore clips (39 minutes) from four Latin American countries with ~100 Hz accelerometer and gyroscope and clip-level metadata | Household activity recognition and video-IMU sensor fusion | open |
 | [RealTimeVideo-Instruct-112K](https://huggingface.co/datasets/zeyun-zhong/RealTimeVideo-Instruct-112K) | 2026-08 | arXiv | 112,102 real-time QA/caption instruction samples, including 22,493 Ego4D and 6,861 Aria Digital Twin samples; queries occur when evidence first becomes visible | streaming video, instruction tuning, video qa | open |
 | [EgoMonth](https://arxiv.org/abs/2608.13113) | 2026-08 | arXiv | 300+ hours from 20 participants over 20-120 days and 1,443 human-crafted questions across 14 tasks; annotations, scripts, and eight sample videos are public while full raw video uses controlled access | Month-scale episodic memory, spatial reasoning, and personal QA | partial |
 | [SERUM](https://arxiv.org/abs/2607.29181) | 2026-07 | COLM 2026 | Extracts compact action and intent state models from 61 egocentric videos spanning coding, cooking, physical activity, and daily life | Interpretable user workflows, intent modeling, and personalized assistants | watch |
@@ -635,6 +639,7 @@ Procedural and activity datasets, from modern industrial assembly to the classic
 
 | Resource | Released | Venue | Scale / signal | Best for | Status |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [Humyn Labs APAC Egocentric Monocular (Labeled)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled) | 2026-08 | Hugging Face | 12 one-minute work clips as hand/head tracking renders with 252 three-second verb/object/caption segments across industrial, hospitality, logistics, and retail scenes | Verb-object action recognition and dense captioning in real workplaces | open |
 | [EventKitchen](https://arxiv.org/abs/2608.04865) | 2026-08 | ECCV 2026 | 5.5 hours from 10 participants in 13 kitchens with stereo events, synchronized RGB/depth/IMU, 10,762 action segments, and 13,482 boxes | Neuromorphic action recognition, object detection, and stereo depth | watch |
 | [Wearable Gait MoCap with Shank-Mounted Ego Cameras](https://doi.org/10.1038/s41597-026-07657-7) | 2026-07 | Scientific Data 2026 | Wearable motion-capture dataset for gait analysis using IMUs and shank-mounted egocentric cameras | Wearable gait analysis and motion-sensor fusion | watch |
 | [Poseidon Egocentric Activity Video Samples](https://huggingface.co/datasets/psdn-ai/egocentric-activity-video-samples) | 2026-06 | Hugging Face | Two auto-gated 1080p, 30 fps everyday activity clips with task, scene, technical, feature, and PII metadata | Lightweight activity-footage and capture-quality review | request |

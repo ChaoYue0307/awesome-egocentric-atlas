@@ -20,7 +20,7 @@
 
 <p align="center"><strong>Conjuntos de datos, benchmarks, modelos y herramientas para visión egocéntrica, IA encarnada y robótica, video-lenguaje, memoria de largo contexto, RA/RV e interacción mano-objeto.</strong></p>
 
-<p align="center"><strong>903</strong> recursos egocéntricos — 242 conjuntos de datos · 155 benchmarks · 450 modelos · 45 herramientas</p>
+<p align="center"><strong>908</strong> recursos egocéntricos — 247 conjuntos de datos · 155 benchmarks · 450 modelos · 45 herramientas</p>
 
 ## Qué incluye
 
