@@ -223,6 +223,7 @@ Broad, large-scale first-person corpora that most egocentric pipelines pretrain 
 
 | Resource | Released | Venue | Scale / signal | Best for | Status |
 | :--- | :---: | :---: | :--- | :--- | :---: |
+| [Skilled Work Stereo](https://huggingface.co/datasets/augmentdata/skilled-work-stereo) | 2026-12 | Hugging Face | 39 episodes and 1.7 hours of skilled workshop work in 12 trades from a calibrated two-camera cap, with raw IMU, factory and refined stereo calibration, and a timed sentence for each step; automatic form-based access | Stereo HOI, human demonstrations, and action segmentation | request |
 | [Eidon Tracker POV](https://huggingface.co/datasets/eidon-ai/tracker-pov) | 2026-09 | Hugging Face | 1,273.8 hours and 13,451 head-camera recordings from 27 contributors, paired with seven-slot upper-body IMU streams at 24 Hz | human demonstrations, sensor fusion, robot learning | open |
 | [Eidon Egocentric POV](https://huggingface.co/buckets/eidon-ai/egocentric-pov) | 2026-09 | Hugging Face | 305.7 hours and 1,370 head-mounted video-only recordings from 37 contributors, without the Tracker POV IMU harness | human demonstrations, robot learning, activities of daily living | open |
 | [RekaDaily-10k (processed)](https://huggingface.co/datasets/RekaAI/RekaDaily-10k-processed) | 2026-09 | Hugging Face | 6,373,064 clips and 10,200 hours reported; captions and Q&A are model-generated and not human-verified | Video-language training and action understanding | open |
