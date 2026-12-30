@@ -12,6 +12,25 @@ meta:
     watch: Recent or important resource whose release state still needs verification.
 
 resources:
+  - name: Skilled Work Stereo
+    kind: dataset
+    released: "2026-12"
+    venue: Hugging Face
+    year: 2026
+    status: request
+    url: https://huggingface.co/datasets/augmentdata/skilled-work-stereo
+    data: https://huggingface.co/datasets/augmentdata/skilled-work-stereo
+    project: https://augmentdata.co/samples
+    scale: "39 episodes and 1.7 hours of skilled workshop work in 12 trades: both eyes of a calibrated stereo cap at 1920 x 1200, raw IMU on the camera clock, and a timed sentence for each step, in LeRobot v3"
+    modalities: [stereo-video, egocentric-video, camera-calibration, imu, captions]
+    tasks: [human-demonstrations, hand-object-interaction, action-segmentation, robot-learning]
+    created_by: Augment Data
+    released_by: augmentdata on Hugging Face
+    access: "Hugging Face auto-gated access with a short form"
+    license: "Augment sample license 1.0"
+    license_url: https://huggingface.co/datasets/augmentdata/skilled-work-previews/blob/main/LICENSE.md
+    verified_at: "2026-12-30"
+
   # --- Late-2026 additions; release checks on 2026-10-29 ---
   - name: SOMA
     kind: benchmark
