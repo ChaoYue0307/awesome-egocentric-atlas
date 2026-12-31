@@ -2,7 +2,7 @@ meta:
   title: Awesome Egocentric Atlas
   description: "Awesome Egocentric Atlas is a catalog of egocentric AI resources for egocentric vision, embodied AI, robotics, VLA, world models, WMA, memory, AR/VR, and hand-object interaction."
   last_major_audit: "2026-08-23"
-  last_updated: "2026-10-29"
+  last_updated: "2026-12-31"
   scope: Egocentric, first-person, wearable-camera, AR/VR headset, body/wrist camera, and ego-exo datasets, benchmarks, models, and tools.
   status_legend:
     open: Public data, annotations, or code were available at the last check; see asset-specific notes and licenses.
@@ -7638,6 +7638,25 @@ resources:
     tasks: [vla, robot-learning, manipulation, action-understanding, data-collection]
     verified_at: "2026-06-22"
     release_note: "Live source checked 2026-06-22; kept on watch until data access, license, and reproducible release metadata are confirmed."
+  - name: ZWM
+    kind: model
+    released: "2026-04"
+    venue: "arXiv"
+    year: 2026
+    status: partial
+    url: https://github.com/awwkl/ZWM
+    paper: https://arxiv.org/abs/2604.10333
+    code: https://github.com/awwkl/ZWM
+    created_by: "Khai Loong Aw et al."
+    released_by: "awwkl"
+    scale: "Single-Child BabyZWM was trained on 132 hours of egocentric video from one child."
+    modalities: [egocentric-video]
+    tasks: [child-view-learning, world-modeling, tracking, depth-estimation]
+    verified_at: "2026-12-31"
+    access: "Request access to BabyView-trained checkpoints from the authors."
+    raw_video_dependency: "Reproducing BabyZWM training requires authorized access to BabyView via Databrary."
+    release_note: "Code and evaluation resources are public. BabyView-trained checkpoints are available by request."
+
   - name: T-REN
     kind: model
     released: "2026-04"
