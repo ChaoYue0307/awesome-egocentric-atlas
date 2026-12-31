@@ -33,7 +33,7 @@
   <a href="https://github.com/ChaoYue0307/awesome-egocentric-atlas/actions/workflows/validate.yml"><img alt="validate" src="https://github.com/ChaoYue0307/awesome-egocentric-atlas/actions/workflows/validate.yml/badge.svg"></a>
   <a href="https://chaoyue0307.github.io/awesome-egocentric-atlas/"><img alt="project site" src="https://img.shields.io/badge/site-GitHub%20Pages-067882"></a>
   <a href="https://huggingface.co/datasets/cy0307/awesome-egocentric-atlas"><img alt="Hugging Face mirror" src="https://img.shields.io/badge/Hugging%20Face-mirror-ffcc4d"></a>
-  <a href="data/resources.yml"><img alt="resources" src="https://img.shields.io/badge/resources-903-0097A7"></a>
+  <a href="data/resources.yml"><img alt="resources" src="https://img.shields.io/badge/resources-904-0097A7"></a>
   <a href="README.md#dataset-atlas"><img alt="datasets" src="https://img.shields.io/badge/datasets-vision%20%7C%20robotics%20%7C%20memory-344054"></a>
   <a href="README.md#models-tools-and-baselines"><img alt="models and tools" src="https://img.shields.io/badge/models-and%20tools-F5A623"></a>
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-667085"></a>
@@ -42,7 +42,7 @@
 
 **Awesome Egocentric Atlas** is a practical catalog of egocentric (first-person) datasets, benchmarks, models, and tools for egocentric vision, embodied AI and robotics, vision-language-action, world models, long-context memory, AR/VR, and hand-object interaction. Each entry summarizes its last-checked public-access status; consult the linked source for current access and licensing.
 
-**Updated:** 2026-10-29.
+**Updated:** 2026-12-31.
 **Last broad catalog audit:** 2026-08-23. Selected entries were checked on 2026-10-29; each resource's `verified_at` records its own check date, not a reproduction of its experiments.
 **Scope:** the main atlas centers on **human or animal first-person capture** from head, glasses, headset, body, wrist, handheld, or synchronized ego-exo rigs (where the ego view is central), alongside explicitly identified synthetic first-person resources. Related but non-egocentric resources, including robot-only datasets, multi-view robotic benchmarks, autonomous-driving 4D data, and general long-video reasoning, are listed separately under [Adjacent and Related Resources](#adjacent-and-related-resources).
 
@@ -101,7 +101,7 @@ For experimental planning, start with the [capture and annotation guide](docs/co
 
 | Signal | What it means for readers |
 | :--- | :--- |
-| 903 egocentric resources | 242 datasets, 155 benchmarks, 450 models, and 45 toolkits, plus 4 collection hubs — across vision, robotics, memory, and AR. 179 related non-egocentric resources are listed separately. |
+| 904 egocentric resources | 242 datasets, 155 benchmarks, 451 models, and 45 toolkits, plus 4 collection hubs — across vision, robotics, memory, and AR. 179 related non-egocentric resources are listed separately. |
 | 6 research areas | Foundation video, procedure/action, hands and 3D, memory/reasoning, robotics/VLA, and AR/wearable sensing. |
 | 5 access states | `open`, `request`, `benchmark`, `partial`, and `watch` keep availability visible before you plan experiments. |
 | Machine-checked catalog | [`data/resources.yml`](data/resources.yml) is the source for type, year, status, URL, tasks, and provenance — and CI keeps the public artifacts in sync. |
@@ -888,6 +888,7 @@ Open models, baselines, and loaders you can build on directly.
 | World Action Models | 2026-05 | arXiv | Survey and taxonomy linking VLA, world models, portable human demonstrations, simulation, and internet-scale egocentric video | [Paper](https://arxiv.org/abs/2605.12090) |
 | Pro2Assist | 2026-05 | arXiv | Continuous step-aware proactive assistance framework with multimodal egocentric perception and AR-glasses evaluation | [Paper](https://arxiv.org/abs/2605.04227) |
 | T-REN | 2026-04 | arXiv | Text-aligned region-token encoder that reduces long-video token counts and improves Ego4D video object localization | [GitHub](https://github.com/savya08/T-REN) |
+| [ZWM](https://github.com/awwkl/ZWM) | 2026-04 | arXiv | Single-Child BabyZWM learns from 132 hours of one child’s egocentric video and supports zero-shot tracking and relative depth estimation. BabyView-trained weights by request. **partial** | [Paper](https://arxiv.org/abs/2604.10333) / [Code](https://github.com/awwkl/ZWM) |
 | V-JEPA 2.1 | 2026-03 | arXiv | Dense self-supervised video representation model with strong Ego4D STA, EPIC-KITCHENS anticipation, and robot-grasping transfer results | [Paper](https://arxiv.org/abs/2603.14482) |
 | EgoViT Object SSL | 2026-03 | CVPR 2026 | Self-supervised object representation learning from continuous, uncurated first-person video | [Paper](https://arxiv.org/abs/2603.13912) |
 | RynnBrain | 2026-02 | arXiv | Open embodied foundation model family with variants for egocentric understanding, localization, physical reasoning, planning, navigation, and VLA | [Paper](https://arxiv.org/abs/2602.14979) |

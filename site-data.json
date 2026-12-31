@@ -3,7 +3,7 @@
     "title": "Awesome Egocentric Atlas",
     "description": "Awesome Egocentric Atlas is a catalog of egocentric AI resources for egocentric vision, embodied AI, robotics, VLA, world models, WMA, memory, AR/VR, and hand-object interaction.",
     "last_major_audit": "2026-08-23",
-    "last_updated": "2026-10-29",
+    "last_updated": "2026-12-31",
     "status_legend": {
       "open": "Public data, annotations, or code were available at the last check; see asset-specific notes and licenses.",
       "request": "Public project exists, but dataset access requires license, form, approval, or institutional agreement.",
@@ -16,22 +16,22 @@
     "huggingface_url": "https://huggingface.co/datasets/cy0307/awesome-egocentric-atlas"
   },
   "summary": {
-    "total_resources": 1082,
-    "egocentric_resources": 903,
+    "total_resources": 1083,
+    "egocentric_resources": 904,
     "adjacent_resources": 179,
     "kind_counts": {
       "benchmark": 155,
       "challenge": 2,
       "collection": 4,
       "dataset": 242,
-      "model": 450,
+      "model": 451,
       "survey": 5,
       "toolkit": 45
     },
     "status_counts": {
       "benchmark": 16,
       "open": 227,
-      "partial": 39,
+      "partial": 40,
       "request": 36,
       "watch": 585
     }
@@ -46,7 +46,7 @@
         "video-language",
         "generation-and-world-models"
       ],
-      "count": 254
+      "count": 255
     },
     {
       "id": "procedure-action",
@@ -69,7 +69,7 @@
         "detection-segmentation",
         "three-d-and-scene"
       ],
-      "count": 396
+      "count": 397
     },
     {
       "id": "memory-reasoning",
@@ -15040,6 +15040,39 @@
       ],
       "release_note": "Live source checked 2026-06-22; kept on watch until data access, license, and reproducible release metadata are confirmed.",
       "verified_at": "2026-06-22"
+    },
+    {
+      "name": "ZWM",
+      "kind": "model",
+      "released": "2026-04",
+      "venue": "arXiv",
+      "year": 2026,
+      "status": "partial",
+      "scope": "egocentric",
+      "url": "https://github.com/awwkl/ZWM",
+      "paper": "https://arxiv.org/abs/2604.10333",
+      "code": "https://github.com/awwkl/ZWM",
+      "created_by": "Khai Loong Aw et al.",
+      "released_by": "awwkl",
+      "scale": "Single-Child BabyZWM was trained on 132 hours of egocentric video from one child.",
+      "tasks": [
+        "child-view-learning",
+        "world-modeling",
+        "tracking",
+        "depth-estimation"
+      ],
+      "task_families": [
+        "foundation-and-representation",
+        "generation-and-world-models",
+        "tracking",
+        "three-d-and-scene"
+      ],
+      "modalities": [
+        "egocentric-video"
+      ],
+      "access": "Request access to BabyView-trained checkpoints from the authors.",
+      "release_note": "Code and evaluation resources are public. BabyView-trained checkpoints are available by request.",
+      "verified_at": "2026-12-31"
     },
     {
       "name": "T-REN",
