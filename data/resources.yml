@@ -9736,6 +9736,23 @@ resources:
     created_by: Jianzhe Ma, Zhonghao Cao, Shangkui Chen, Yichen Xu, Wenxuan Wang, Qin Jin
     release_note: arXiv paper; virtual first-person setting, not wearable-camera capture
     verified_at: "2026-06-20"
+  - name: GameplayQA
+    kind: benchmark
+    released: "2026-03"
+    venue: "ACL 2026"
+    year: 2026
+    status: open
+    url: https://hats-ict.github.io/gameplayqa/
+    paper: https://arxiv.org/abs/2603.24329
+    code: https://github.com/HATS-ICT/GameplayQA
+    data: https://huggingface.co/datasets/wangyz1999/GameplayQA
+    scale: "2.4K multiple-choice QA pairs over first-person gameplay video from 9 commercial 3D games, including synchronized multi-player POVs"
+    modalities: [first-person-video, qa]
+    tasks: [first-person-qa, virtual-egocentric-reasoning, temporal-reasoning, cross-view-reasoning]
+    license: mit
+    created_by: Yunzhe Wang, Runhui Xu, Kexin Zheng, Tianyi Zhang, Jayavibhav Niranjan Kogundi, Soham Hans, Volkan Ustun
+    scope_note: "Virtual first-person setting, not wearable-camera capture."
+    verified_at: "2027-01-01"
   - name: Causal-Plan-1M
     kind: benchmark
     released: "2026-06"
